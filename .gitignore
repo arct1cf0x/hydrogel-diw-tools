@@ -5,3 +5,5 @@
 !/.gitignore
 !/shape_tool.py
 !/solid_tool.py
+!/README.md
+!/LICENSE
