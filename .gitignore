@@ -1,0 +1,7 @@
+# Ignore everything except the files listed below, so G-code exports,
+# previews and notebooks don't end up in the repository.
+# To add another file to the repo, add a line for it here: !filename
+/*
+!/.gitignore
+!/shape_tool.py
+!/solid_tool.py
